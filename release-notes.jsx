@@ -62,6 +62,19 @@ function ReleaseHero() {
 
 const RELEASES = [
   {
+    version: '4.7.0', date: 'December 2026',
+    entries: [
+      { tag: 'new', tagLabel: 'New', title: 'Menu theme added', body: (
+        <p>“Hyperdrive” is a new menu theme, available now in the Settings page.</p>) },
+      { tag: 'new', tagLabel: 'New', title: 'Search a site\'s own search box', body: (
+        <p>A new button next to the padlock sends the text you highlighted, or typed in the menu, straight into the website's own search box, ready for you to press Enter.</p>) },
+      { tag: 'changed', tagLabel: 'Changed', title: 'Menu themes unlock as you go', body: (
+        <p>Menu themes now unlock as you use Slick Click.</p>) },
+      { tag: 'improved', tagLabel: 'Improved', title: 'Simpler Settings', body: (
+        <p>The Settings page has been tidied up and is now simpler to navigate.</p>) },
+    ],
+  },
+  {
     version: '4.6.0', date: 'November 2026',
     entries: [
       { tag: 'new', tagLabel: 'New', title: 'Menu theme added', body: (
@@ -274,7 +287,7 @@ function Footer() {
             <span style={{ fontSize: '9px', textTransform: 'uppercase', letterSpacing: '0.1em', opacity: 0.5, fontWeight: 500 }}>Developed by</span>
             <img src="sinope-lockup-gray.png" alt="Sinope" style={{ height: 46, width: 'auto' }} />
           </span>
-          <span>v.4.6.0. Last updated November 2026</span>
+          <span>v.4.7.0. Last updated December 2026</span>
         </div>
       </div>
     </footer>

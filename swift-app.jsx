@@ -1070,7 +1070,7 @@ function CompatibilityStrip() {
 const KB_CARDS = [
 { side: 'left', k: 'esc', top: true, t: 'Close the menu', b: 'Esc closes the floating menu.' },
 { side: 'left', k: 'tab', t: 'Focus the site icons', b: 'Tab moves into the icons. Press again to cycle through them.' },
-{ side: 'bottom', k: 'alt', t: 'Open from anywhere', b: 'Alt+S opens Slick Click on the current page. Alt+A opens the AI Box.' },
+{ side: 'bottom', k: 'alt', t: 'Open from anywhere', b: 'Alt+S opens Slick Click on the current page (Alt+C on Firefox). Alt+A opens the AI Box.' },
 { side: 'right', k: 'n9', top: true, t: 'Search instantly', b: 'Once an icon is focused, press 1 to 9 to search that numbered site.' },
 { side: 'right', k: 'enter', t: 'Search the focused site', b: 'Or your default site if none is focused.' },
 { side: 'bottom', k: 'arr', t: 'Move around', b: 'Arrow keys move focus between site icons, across and up or down a row.' }];
